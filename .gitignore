@@ -1,0 +1,5 @@
+build/
+mcc
+*.o
+ast.dot
+ast.png
