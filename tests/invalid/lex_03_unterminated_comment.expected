@@ -1,0 +1,2 @@
+Lexical error (line 4): unterminated block comment starting with '/*'
+Compilation failed: 1 lexical error(s), 0 syntax error(s). Later phases skipped.

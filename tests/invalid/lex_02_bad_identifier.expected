@@ -1,0 +1,2 @@
+Lexical error (line 2): invalid identifier (starts with a digit) '9abc'
+Compilation failed: 1 lexical error(s), 0 syntax error(s). Later phases skipped.

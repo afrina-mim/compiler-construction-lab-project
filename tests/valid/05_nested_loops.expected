@@ -1,0 +1,23 @@
+    total = 0
+    i = 0
+L1:
+    t1 = i < 3
+    if_false t1 goto L2
+    j = 0
+L3:
+    t2 = j < 3
+    if_false t2 goto L4
+    t3 = i != j
+    if_false t3 goto L5
+    t4 = total + 1
+    total = t4
+L5:
+    t5 = j + 1
+    j = t5
+    goto L3
+L4:
+    t6 = i + 1
+    i = t6
+    goto L1
+L2:
+    print total

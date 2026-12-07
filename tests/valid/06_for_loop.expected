@@ -1,0 +1,12 @@
+    sum = 0
+    i_s1 = 1
+L1:
+    t1 = i_s1 <= 5
+    if_false t1 goto L2
+    t2 = sum + i_s1
+    sum = t2
+    t3 = i_s1 + 1
+    i_s1 = t3
+    goto L1
+L2:
+    print sum

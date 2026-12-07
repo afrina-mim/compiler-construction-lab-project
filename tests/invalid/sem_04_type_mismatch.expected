@@ -1,0 +1,2 @@
+Semantic error (line 1): cannot assign 'float' expression to 'bool' variable 'b'
+Compilation failed: 1 semantic error(s).

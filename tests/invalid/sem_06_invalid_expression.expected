@@ -1,0 +1,4 @@
+Semantic error (line 5): operator '+' cannot be applied to 'bool' and 'int'
+Semantic error (line 6): operator '&&' cannot be applied to 'int' and 'bool'
+Semantic error (line 7): condition of 'if' must be bool, got 'int'
+Compilation failed: 3 semantic error(s).

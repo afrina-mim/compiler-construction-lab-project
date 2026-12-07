@@ -1,0 +1,13 @@
+int a;
+int b;
+int c;
+float f;
+bool ok;
+a = 5;
+b = 10;
+c = a + b * 2 % 3;
+f = a / 2 + 1.5;
+ok = a < b && !(c == 0) || false;
+print c;
+print f;
+print ok;

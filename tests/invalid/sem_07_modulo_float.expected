@@ -1,0 +1,2 @@
+Semantic error (line 4): operator '%' cannot be applied to 'int' and 'float'
+Compilation failed: 1 semantic error(s).

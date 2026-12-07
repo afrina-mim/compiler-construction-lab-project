@@ -1,0 +1,2 @@
+Semantic error (line 6): scope violation: 'y' (declared at line 3) is not visible here
+Compilation failed: 1 semantic error(s).
