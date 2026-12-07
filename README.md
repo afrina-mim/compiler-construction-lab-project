@@ -4,7 +4,7 @@ Compiler front-end for a small C-like language: lexer, parser, AST,
 symbol table, semantic analysis and three address code (TAC) generation.
 Compiler Construction Lab project, Metropolitan University Bangladesh.
 
-Author: YOUR NAME, STUDENT ID
+Author: AFRINA AKTER MIM, 232-115-286
 
 ## Features
 - Types: int, float, bool
